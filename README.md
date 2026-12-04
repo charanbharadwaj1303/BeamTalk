@@ -1,5 +1,7 @@
 # BeamTalk
 
+![BeamTalk diagram](docs/images/example-flow.svg)
+
 **Underwater optical communication**
 
 An underwater optical communication project. The earlier summary associates it with embedded communication and signal processing.
@@ -31,3 +33,5 @@ Uses only the Python standard library. Tests check example behaviour with synthe
 Original modulation, transmitter and receiver circuits, wavelength, link range, and measured error rate are unavailable.
 
 No experimental measurements, simulation plots, research achievements, or hardware performance claims are supplied. Individual contributions and collaborator credits require original records.
+
+See the [reproduction and evidence guide](docs/REPRODUCTION.md) and [validation record](docs/VALIDATION.md).
